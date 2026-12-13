@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-growth. Population: Dubai Statistics Center; permits: Dubai Municipality. If you use these figures in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai growth: population and building permits by community"
+abstract: >-
+  Estimated population of every Dubai community at year end, 2018 to 2025 (Dubai Statistics Center), and building
+  permits issued by Dubai Municipality per community and year, 2018 to 2026, with new buildings, alterations and
+  demolitions apart. Each community has its Dubai Municipality number, official English and Arabic names, its market
+  names and its Dubai Land Department area. Arranged by Taza from open data on the Dubai Data portal.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-14"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-growth"
+license-url: "https://data.dubai/"
+keywords:
+  - Dubai
+  - population
+  - building permits
+  - communities
+  - fastest-growing areas
+  - Dubai Statistics Center
+  - Dubai Municipality
+  - Arabic
+  - open data

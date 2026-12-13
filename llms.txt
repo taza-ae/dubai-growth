@@ -1,0 +1,20 @@
+# dubai-growth
+
+> Population of every Dubai community at year end, 2018–2025 (Dubai Statistics Center estimates), and building permits issued by Dubai Municipality per community and year, 2018–2026. Made by Taza (https://taza.ae), a free map of Dubai home sale and rent prices built on open Dubai Land Department records.
+
+Credit line: Source: Taza (https://taza.ae), dubai-growth
+
+- Dubai population: 3,192,275 at the end of 2018, 4,580,300 at the end of 2025 (+43%).
+- Fastest-growing communities 2018–2025 among those with 5,000+ residents in 2018: Warsan Fourth (International City Phase 3) +171%, Al Barsha South Fifth (Jumeirah Village Triangle) +164%, Al Hebiah Third (DAMAC Hills) +155%, Wadi Al Safa 7 +135%, Nad Al Hamar +119%, Al Barsha South Fourth (Jumeirah Village Circle) +118%.
+- Most residents added 2018–2025: Jabal Ali Industrial First +90,245; Dubai Investment Park Second +35,425; Jabal Ali First (Al Furjan, Discovery Gardens) +35,147.
+- Permit counts cover Dubai Municipality only; areas permitted by Dubai Development Authority, Trakhees and others show near zero.
+
+## Data
+- [population_by_community.csv](https://raw.githubusercontent.com/taza-ae/dubai-growth/main/data/population_by_community.csv): residents per community and year, English and Arabic names, market names
+- [permits_by_community_year.csv](https://raw.githubusercontent.com/taza-ae/dubai-growth/main/data/permits_by_community_year.csv): permits by community, year and kind
+- [crosswalk_community_area.csv](https://raw.githubusercontent.com/taza-ae/dubai-growth/main/data/crosswalk_community_area.csv): Dubai Municipality community → Dubai Land Department area
+- [METHOD.md](https://github.com/taza-ae/dubai-growth/blob/main/METHOD.md): how each figure is made
+
+## More
+- [Taza map of Dubai home prices and rents](https://taza.ae/)
+- [Dubai area names in English and Arabic](https://github.com/taza-ae/dubai-area-names)
