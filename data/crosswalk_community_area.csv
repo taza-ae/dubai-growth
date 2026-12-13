@@ -1,0 +1,233 @@
+community_no,community_name_en,community_name_ar,dld_area_id,area_slug,area_name_en,area_name_ar,known_as
+101,NAKHLAT DEIRA,نخلة ديره,432,palm-deira,Palm Deira,نخلة ديرة,
+111,AL CORNICHE,الكورنيش,431,al-cornich,Al-Cornich,الكورنيش,
+112,AL RAS,الراس,242,al-ras,Al Ras,الراس,
+113,AL DAGHAYA,الضغاية,238,al-dhagaya,Al Dhagaya,الضغايه,
+114,AL BUTEEN,البطين,254,al-buteen,Al Buteen,البطين,
+115,AL SABKHA,السبخة,237,al-sabkha,Al Sabkha,السبخه,
+116,AYAL NASIR,عيال ناصر,235,eyal-nasser,Eyal Nasser,عيال ناصر,
+117,AL MURAR,المرر,339,al-mararr,Al Mararr,المرر,
+118,NAIF,نايف,362,naif,Naif,نايف,
+119,AL RIGGA,الرقة,356,al-rega,Al Rega,الرقه,
+121,CORNICHE DEIRA,كورنيش ديره,416,cornich-deira,Cornich Deira,كورنيش ديره,
+122,AL BARAHA,البراحة,239,al-baraha,Al Baraha,البراحه,
+123,AL MUTEENA,المطينة,249,al-muteena,Al Muteena,المطينه,
+124,AL MURAQQABAT,المرقبات,244,al-murqabat,Al Murqabat,المرقبات,
+125,RIGGAT AL BUTEEN,رقة البطين,255,rega-al-buteen,Rega Al Buteen,رقه البطين,
+126,ABU HAIL,أبو هيل,230,abu-hail,Abu Hail,ابو هيل,
+127,HOR AL ANZ,هور العنز,233,hor-al-anz,Hor Al Anz,هور العنز,
+128,AL KHABAISI,الخبيصي,247,al-khabeesi,Al Khabeesi,الخبيصى,
+129,PORT SAEED,بور سعيد,240,port-saeed,Port Saeed,بور سعيد,
+131,AL HAMRIYA PORT,ميناء الحمرية,346,al-hamriya-port,Al Hamriya Port,ميناء الحمريه,
+132,AL WUHEIDA,الوحيدة,382,al-waheda,Al Waheda,الوحيده,
+133,HOR AL ANZ EAST,هور العنز شرق,234,hor-al-anz-east,Hor Al Anz East,هور العنز شرق,
+134,AL MAMZAR,الممزر,231,al-mamzer,Al Mamzer,الممزر,
+213,NADD SHAMMA,ند شما,327,nad-shamma,Nad Shamma,ند شما,
+214,AL GARHOUD,القرهود,378,al-garhoud,Al Garhoud,القرهود,
+215,UMM RAMOOL,أم رمول,248,um-ramool,Um Ramool,ام رمول,
+216,AL RASHIDIYA,الراشدية,300,al-rashidiya,Al Rashidiya,الراشديه,
+221,DUBAI INT'L AIRPORT,مطار دبي الدولي,430,dubai-international-airport,Dubai International Airport,مطار دبي الدولي,
+226,AL TWAR FIRST,الطوار الأولى,358,al-twar-first,Al Twar First,الطوار الاولى,
+227,AL TWAR SECOND,الطوار الثانية,310,al-twar-second,Al Twar Second,الطوار الثانيه,
+228,AL TWAR THIRD,الطوار الثالثة,359,al-twar-third,Al Twar Third,الطوار الثالثه,
+231,AL NAHDA FIRST,النهدة الأولى,355,al-nahda-first,Al Nahda First,النهده الاولى,
+232,AL QUSAIS,القصيص,305,al-qusais,AL QUSAIS,القصيص,
+233,AL TWAR FIFTH,الطوار الخامسة,357,al-twar-fifth,AL TWAR FIFTH,الطوار الخامسة,
+234,AL TWAR FOURTH,الطوار الرابعة,306,al-twar-fourth,Al Twar Fourth,الطوار الرابعة,
+241,AL NAHDA SECOND,النهدة الثانية,301,al-nahda-second,Al Nahda Second,النهده الثانيه,
+242,AL QUSAIS IND. FIRST,القصيص الصناعية الأولى,363,al-qusais-industrial-first,Al Qusais Industrial First,القصيص الصناعيه الاولى,
+243,AL QUSAIS IND. SECOND,القصيص الصناعية الثانية,320,al-qusais-industrial-second,Al Qusais Industrial Second,القصيص الصناعيه الثانيه,
+244,MUHAISANAH THIRD,محيصنة الثالثة,311,muhaisanah-third,Muhaisanah Third,محيصنه الثالثه,
+245,MUHAISANAH FOURTH,محيصنة الرابعة,361,muhaisanah-fourth,Muhaisanah Fourth,محيصنه الرابعه,
+246,AL QUSAIS IND. THIRD,القصيص الصناعية الثالثة,321,al-qusais-industrial-third,Al Qusais Industrial Third,القصيص الصناعيه الثالثه,
+247,AL QUSAIS IND. FOURTH,القصيص الصناعية الرابعة,322,al-qusais-industrial-fourth,Al Qusais Industrial Fourth,القصيص الصناعيه الرابعه,
+248,AL QUSAIS IND. FIFTH,القصيص الصناعية الخامسة,323,al-qusais-industrial-fifth,Al Qusais Industrial Fifth,القصيص الصناعيه الخامسه,
+251,MIRDIF,مردف,232,mirdif,Mirdif,مردف,
+252,MUSHRAIF,مشرف,404,mushrif,Mushrif,مشرف,
+261,MUHAISNAH FIRST,محيصنة الأولى,312,muhaisanah-first,Muhaisanah First,محيصنه الاولى,Madinat Badr
+262,AL MIZHAR FIRST,المزهر الأولى,316,al-mizhar-first,Al Mizhar First,المزهر الاولى,
+263,AL MIZHAR SECOND,المزهر الثانية,394,al-mizhar-second,Al Mizhar Second,المزهر الثانيه,
+264,MUHAISANAH SECOND,محيصنة الثانية,360,muhaisanah-second,Muhaisanah Second,محيصنه الثانيه,
+265,AL MIZHAR FOURTH,المزهر الرابعة,402,al-mizhar-fourth,AL MIZHAR FOURTH,المزهر الرابعة,
+266,AL MIZHAR THIRD,المزهر الثالثة,403,al-mizhar-third,Al Mizhar Third,المزهر الثالثة,
+267,MUHAISANAH FIFTH,محيصنة الخامسة,475,muhaisanah-fifth,Muhaisanah Fifth,محيصنة الخامسة,
+268,OUD AL MUTEENA,عود المطينة,474,oud-al-muteena-474,OUD AL MUTEENA,عود المطينة,
+271,WADI ALAMARDI,وادي العمردي,401,wadi-al-amardi,Wadi Al Amardi,وادي العمردي,
+281,AL KHWANEEJ FIRST,الخوانيج الأولى,396,al-khawaneej-first,Al Khawaneej First,الخوانيج الأولى,
+282,AL KHWANEEJ SECOND,الخوانيج الثانية,397,al-khawaneej-second,Al Khawaneej Second,الخوانيج الثانية,
+283,ALEYAS,العياص,400,al-eyas,Al Eyas,العياص,
+284,AL TTAY,الطي,438,al-ttay,Al Ttay,الطي,
+301,,,456,jumeira-island-first,Jumeira Island First,جزيرة جميرا الأولى,
+302,JUMEIRA BAY,جميرا باي,527,island-2,Island 2,جزيرة 2,Jumeira Bay
+303,WORLD ISLANDS,جزر العالم,413,world-islands,World Islands,جزر العالم,The World
+304,JUMEIRA ISLAND 2,جزيرة جميرا الثانية,530,jumeira-island-2,Jumeira Island 2,جزيرة جميرا الثانية,
+311,AL SHINDAGHA,الشندغة,324,shandagha,Shandagha,الشندغه,
+312,AL SOUQ AL KABEER,السوق الكبير,367,al-suq-al-kabeer,Al Suq Al Kabeer,السوق الكبير,
+313,AL HAMRIYA,الحمرية,269,al-hamriya,Al Hamriya,الحمريه,
+314,UMM HURAIR FIRST,أم هرير الأولى,325,um-hurair-first,Um Hurair First,ام هرير الاولى,
+315,UMM HURAIR SECOND,أم هرير الثانية,326,um-hurair-second,Um Hurair Second,ام هرير الثانيه,
+316,AL RAFFA,الرفاعة,267,al-raffa,Al Raffa,الرفاعه,
+317,MANKHOOL,منخول,278,mankhool,Mankhool,منخول,
+318,AL KARAMA,الكرامة,271,al-karama,Al Karama,الكرامه,
+319,OUD METHA,عود ميثاء,388,oud-metha,Oud Metha,عود ميثا,
+321,MADINAT DUBAI AL MELAHEYAH,مدينة دبي الملاحية,333,madinat-dubai-almelaheyah,Madinat Dubai Almelaheyah,مدينة دبي الملاحية,Dubai Maritime City
+322,AL HUDAIBA,الحضيبة,365,al-hudaiba,Al Hudaiba,الحضيبه,
+323,AL JAFILIYA,الجافلية,328,al-jafliya,Al Jafliya,الجافليه,
+324,AL KIFAF,الكفاف,366,al-kifaf,Al Kifaf,الكفاف,Wasl 1
+325,ZAA'BEEL FIRST,زعبيل الأولى,331,zaabeel-first,Zaabeel First,زعبيل الاولى,
+326,AL JADAF,الجداف,334,al-jadaf,Al Jadaf,الجداف,Jaddaf Waterfront
+332,JUMEIRA FIRST,جميرا الأولى,317,jumeirah-first,Jumeirah First,جميرا الاولى,LA MER
+333,AL BADA',البدع,276,al-bada,Al Bada,البدع,
+334,AL SATWA,السطوة,266,al-satwa,Al Satwa,السطوه,Jumeirah Garden City
+335,TRADE CENTER FIRST,المركز التجاري الأولى,341,trade-center-first,Trade Center First,المركز التجارى الاولى,
+336,TRADE CENTER SECOND,المركز التجاري الثانية,329,trade-center-second,Trade Center Second,المركز التجارى الثانيه,
+337,ZAA'BEEL SECOND,زعبيل الثانية,332,zaabeel-second,Zaabeel Second,زعبيل الثانيه,
+342,JUMEIRA SECOND,جميرا الثانية,375,jumeirah-second,Jumeirah Second,جميرا الثانيه,
+343,AL WASL,الوصل,364,al-wasl,Al Wasl,الوصل,City Walk
+345,BURJ KHALIFA,برج خليفة,390,burj-khalifa,Burj Khalifa,برج خليفة,DownTown Dubai
+346,BUSINESS BAY,الخليج التجاري,526,business-bay,Business Bay,الخليج التجارى,
+347,AL MERKADH,المركاض,412,al-merkadh,Al Merkadh,المركاض,Meydan One Community; SOBHA HARTLAND
+352,JUMEIRA THIRD,جميرا الثالثة,318,jumeirah-third,Jumeirah Third,جميرا الثالثه,
+353,AL SAFA FIRST,الصفا الأولى,313,al-saffa-first,Al Saffa First,الصفا الاولى,
+354,AL QOUZ FIRST,القوز الأولى,338,al-goze-first,Al Goze First,القوز الاولى,
+355,GHADEER AL TAIR,غدير الطير,340,ghadeer-al-tair,Ghadeer Al tair,غدير الطير,
+356,UMM SUQEIM FIRST,أم سقيم الأولى,303,um-suqaim-first,Um Suqaim First,ام سقيم الاولى,
+357,AL SAFA SECOND,الصفا الثانية,314,al-saffa-second,Al Saffa Second,الصفا الثانيه,
+358,AL QOUZ THIRD,القوز الثالثة,347,al-goze-third,Al Goze Third,القوز الثالثه,
+359,AL QOUZ FOURTH,القوز الرابعة,348,al-goze-fourth,Al Goze Fourth,القوز الرابعه,
+362,UMM SUQEIM SECOND,أم سقيم الثانية,304,um-suqaim-second,Um Suqaim Second,ام سقيم الثانيه,
+363,AL MANARA,المنارة,315,al-manara,Al Manara,المناره,
+364,AL QOUZ IND.FIRST,القوز الصناعية الأولى,308,al-goze-industrial-first,Al Goze Industrial First,القوز الصناعيه الاولى,
+365,AL QOUZ IND.SECOND,القوز الصناعية الثانية,372,al-goze-industrial-second,Al Goze Industrial Second,القوز الصناعيه الثانيه,
+366,UMM SUQEIM THIRD,أم سقيم الثالثة,370,um-suqaim-third,Um Suqaim Third,ام سقيم الثالثه,
+367,UMM AL SHEIF,أم الشيف,374,um-al-sheif,Um Al Sheif,ام الشيف,
+368,AL QOUZ IND.THIRD,القوز الصناعية الثالثة,309,al-goze-industrial-third,Al Goze Industrial Third,القوز الصناعيه الثالثه,
+369,AL QOUZ IND.FOURTH,القوز الصناعية الرابعة,373,al-goze-industrial-fourth,Al Goze Industrial Fourth,القوز الصناعيه الرابعه,
+372,AL SAFOUH FIRST,الصفوح الأولى,307,al-safouh-first,Al Safouh First,الصفوح الاولى,Sufouh Gardens
+373,AL BARSHA FIRST,البرشاء الأولى,368,al-barsha-first,Al Barsha First,البرشاء الاولى,
+375,AL BARSHA THIRD,البرشاء الثالثة,369,al-barsha-third,Al Barsha Third,البرشاء الثالثه,
+376,AL BARSHA SECOND,البرشاء الثانية,393,al-barsha-second,Al Barsha Second,البرشاء الثانيه,
+381,NAKHLAT JUMEIRA,نخلة جميرا,410,palm-jumeirah,Palm Jumeirah,نخلة جميرا,
+382,AL SAFOUH SECOND,الصفوح الثانية,371,al-safouh-second,Al Safouh Second,الصفوح الثانيه,Site A
+383,AL THANYAH FIRST,الثنيه الأولى,443,al-thanyah-first,Al Thanyah First,الثنيه الأولى,Barsha Heights
+384,AL THANYAH SECOND,الثنيه الثانية,433,al-thanyah-second,Al Thanyah Second,الثنيه الثانية,
+388,AL THANYAH THIRD,الثنيه الثالثة,351,al-thanyah-third,Al Thanyah Third,الثنيه الثالثة,The Greens
+392,MARSA DUBAI,مرسى دبي,330,marsa-dubai,Marsa Dubai,مرسى دبي,Dubai Marina
+393,AL THANYAH FIFTH,الثنيه الخامسة,350,al-thanyah-fifth,Al Thanyah Fifth,الثنيه الخامسة,DMCC Master Community
+394,AL THANYAH FOURTH,الثنيه الرابعة,352,al-thanayah-fourth,Al Thanayah Fourth,الثنيه الرابعة,Emirates Living
+412,AL KHEERAN,الخيران,437,al-kheeran,Al Kheeran,الخيران,Festival City
+413,RAS AL KHOR,راس الخور,282,ras-al-khor,Ras Al Khor,راس الخور,
+415,AL KHEERAN FIRST,الخيران الأولى,447,al-khairan-first,Al Khairan First,الخيران الأولى,Dubai Creek Harbour
+416,NADD AL HAMAR,ند الحمر,264,nad-al-hamar,Nad Al Hamar,ند الحمر,
+421,AL WARQA'A FIRST,الورقاء الأولى,297,al-warqa-first,Al Warqa First,الورقاء الاولى,
+422,AL WARQA'A SECOND,الورقاء الثانية,354,al-warqa-second,Al Warqa Second,الورقاء الثانيه,
+423,AL WARQA'A THIRD,الورقاء الثالثة,298,al-warqa-third,Al Warqa Third,الورقاء الثالثه,
+424,AL WARQA'A FOURTH,الورقاء الرابعة,299,al-warqa-fourth,Al Warqa Fourth,الورقاء الرابعه,
+425,AL WARQA'A FIFTH,الورقاء الخامسة,450,al-warqa-fifth,Al Warqa Fifth,الورقاء الخامسة,
+431,AL ATHBAH,العذبة,473,al-athbah,AL Athbah,العذبة,
+451,,,279,tawaa-al-sayegh,Tawaa Al Sayegh,طوى الصايغ,
+500,,,284,jabal-ali,Jabal Ali,جبل على,Down Town Jabal Ali
+501,NAKHLAT JABAL ALI,نخلة جبل علي,411,palm-jabal-ali,Palm Jabal Ali,نخلة جبل علي,
+502,AL WAJEHA AL BAHRIAH,الواجهة البحرية,446,al-wajehah-al-bhariyah,Al Wajehah Al Bhariyah,الواجهة البحرية,Dubai Water Front
+511,HESSYAN FIRST,حصيان الأولى,522,hessyan-first,Hessyan First,حصيان الاولى,Badra; Veneto; Dubai Water Front
+512,HESSYAN SECOND,حصيان الثانية,481,hessyan-second,Hessyan Second,حصيان الثانية,Dubai Water Front
+513,SAIH SHUAIB 1,سيح شعيب 1,480,saih-shuaib-1,Saih Shuaib 1,سيح شعيب 1,JABEL ALI HILLS
+516,JABAL ALI INDUSTRIAL THIRD,جبل علي الصناعية الثالثة,479,jabal-ali-industrial-third,Jabal Ali Industrial Third,جبل علي الصناعية الثالثة,Down Town Jabal Ali
+518,JABAL ALI INDUSTRIAL SECOND,جبل علي الصناعية الثانية,478,jabal-ali-industrial-second,Jabal Ali Industrial Second,جبل علي الصناعية الثانية,Down Town Jabal Ali
+521,MADINAT AL MATAAR,مدينة المطار,462,madinat-al-mataar,Madinat Al Mataar,مدينة المطار,Dubai World Central; Dubai South Residential District
+531,SAIH SHUAIB 2,سيح شعيب 2,453,saih-shuaib-2,Saih Shuaib 2,سيح شعيب 2,
+532,SAIH SHUAIB 3,سيح شعيب 3,454,saih-shuaib-3,Saih Shuaib 3,سيح شعيب 3,Dubai Industrial City
+533,SAIH SHUAIB 4,سيح شعيب 4,455,saih-shuaib-4,Saih Shuaib 4,سيح شعيب 4,Dubai Industrial City
+591,JABAL ALI FIRST,جبل علي الأولى,445,jabal-ali-first,Jabal Ali First,جبل علي الأولى,Al Furjan; Discovery Gardens
+592,JABAL ALI SECOND,جبل علي الثانية,472,jabal-ali-second,Jabal Ali Second,جبل علي الثانية,
+593,JABAL ALI THIRD,جبل علي الثالثة,476,jabal-ali-third,Jabal Ali Third,جبل علي الثالثة,
+594,MENA JABAL ALI,ميناء جبل علي,477,mena-jabal-ali,Mena Jabal Ali,ميناء جبل علي,
+597,DUBAI INVESTMENT PARK SECOND,مجمع دبي للاستثمار الثاني,459,dubai-investment-park-second,Dubai Investment Park Second,مجمع دبي للاستثمار الثاني,
+598,DUBAI INVESTMENT PARK FIRST,مجمع دبي للاستثمار الأول,458,dubai-investment-park-first,Dubai Investment Park First,مجمع دبي للاستثمار الاول,
+599,JABAL ALI INDUSTRIAL FIRST,جبل علي الصناعية الأولى,395,jabal-ali-industrial-first,Jabal Ali Industrial First,جبل على الصناعية الأولى,
+600,,,285,nad-al-shiba,Nad Al Shiba,ند الشبا,
+611,BU KADRA,بو كدرة,405,bukadra,Bukadra,بوكدرة,
+612,RAS AL KHOR IND. FIRST,رأس الخور الصناعية الأولى,376,ras-al-khor-industrial-first,Ras Al Khor Industrial First,راس الخور الصناعيه الاولى,
+613,RAS AL KHOR IND. SECOND,رأس الخور الصناعية الثانية,319,ras-al-khor-industrial-second,Ras Al Khor Industrial Second,راس الخور الصناعيه الثانيه,
+614,RAS AL KHOR IND. THIRD,رأس الخور الصناعية الثالثة,342,ras-al-khor-industrial-third,Ras Al Khor Industrial Third,راس الخور الصناعيه الثالثه,
+615,NADD AL SHIBA SECOND,ند الشبا الثانية,336,nad-al-shiba-second,Nad Al Shiba Second,ند الشبا الثانيه,
+616,NADD AL SHIBA THIRD,ند الشبا الثالثة,337,nad-al-shiba-third,Nad Al Shiba Third,ند الشبا الثالثه,Nad Al Sheba
+617,NADD AL SHIBA FOURTH,ند الشبا الرابعة,406,nad-al-shiba-fourth,Nad Al Shiba Fourth,ند الشبا الرابعه,
+618,NADD AL SHIBA FIRST,ند الشبا الأولى,335,nad-al-shiba-first,Nad Al Shiba First,ند الشبا الاولى,Meydan Racecourse Community
+621,WARSAN FIRST,ورسان الأولى,343,al-warsan-first,Al Warsan First,ورسان الاولى,International City Phase 1
+622,WARSAN SECOND,ورسان الثانية,344,al-warsan-second,Al Warsan Second,ورسان الثانيه,AL WARSAN INDUSTRIAL
+624,WARSAN FOURTH,ورسان الرابعة,483,warsan-fourth,Warsan Fourth,ورسان الرابعة,International City Phase 3
+626,NADD HESSA,ند حصه,484,nadd-hessa,Nadd Hessa,ند حصة,Silicon Oasis
+631,HADAEQ SHEIKH MOHAMMED BIN RASHID,حدائق الشيخ محمد بن راشد,482,hadaeq-sheikh-mohammed-bin-rashid,Hadaeq Sheikh Mohammed Bin Rashid,حدائق الشيخ محمد بن راشد,Dubai Hills Estate
+643,WADI AL SAFA 2,وادي الصفا 2,464,wadi-al-safa-2,Wadi Al Safa 2,وادي الصفا 2,Liwan1; Falcon City
+645,WADI AL SAFA 3,وادي الصفا 3,465,wadi-al-safa-3,Wadi Al Safa 3,وادي الصفا 3,Majan
+646,WADI AL SAFA 4,وادي الصفا 4,466,wadi-al-safa-4,Wadi Al Safa 4,وادي الصفا 4,City Of Arabia
+648,WADI AL SAFA 5,وادي الصفا 5,467,wadi-al-safa-5,Wadi Al Safa 5,وادي الصفا 5,Dubai Land Residence Complex
+664,WADI AL SAFA 6,وادي الصفا 6,434,wadi-al-safa-6,Wadi Al Safa 6,وادي الصفا 6,Arabian Ranches - 1
+665,WADI AL SAFA 7,وادي الصفا 7,463,wadi-al-safa-7,Wadi Al Safa 7,وادي الصفا 7,
+671,AL BARSHA SOUTH FIRST,البرشاء جنوب الأولى,415,al-barshaa-south-first,Al Barshaa South First,البرشاء جنوب الاولى,
+672,AL BARSHA SOUTH SECOND,البرشاء جنوب الثانية,414,al-barshaa-south-second,Al Barshaa South Second,البرشاء جنوب الثانية,Dubai Science Park
+673,AL BARSHA SOUTH THIRD,البرشاء جنوب الثالثة,409,al-barshaa-south-third,Al Barshaa South Third,البرشاء جنوب الثالثة,Arjan
+674,AL HEBIAH FIRST,الحبيه الأولى,444,al-hebiah-first,Al Hebiah First,الحبيه الاولى,Motor City
+675,AL HEBIAH SECOND,الحبيه الثانية,452,al-hebiah-second,Al Hebiah Second,الحبيه الثانية,Dubai Studio City
+676,AL HEBIAH THIRD,الحبيه الثالثة,523,al-hebiah-third,Al Hebiah Third,الحبية الثالثة,DAMAC HILLS
+677,AL HEBIAH SIXTH,الحبيه السادسة,531,al-hebiah-sixth,Al Hebiah Sixth,الحبيه السادسة,Mudon
+681,AL BARSHA SOUTH FOURTH,البرشاء جنوب الرابعة,441,al-barsha-south-fourth,Al Barsha South Fourth,البرشاء جنوب الرابعة,Jumeirah Village Circle
+682,AL HEBIAH FOURTH,الحبيه الرابعة,435,al-hebiah-fourth,Al Hebiah Fourth,الحبيه الرابعة,Dubai Sports City
+683,AL HEBIAH FIFTH,الحبيه الخامسة,451,al-hebiah-fifth,Al Hebiah Fifth,الحبيه الخامسة,DAMAC Lagoons; Remraam
+684,AL BARSHA SOUTH FIFTH,البرشاء جنوب الخامسة,442,al-barsha-south-fifth,Al Barsha South Fifth,البرشاء جنوب الخامسة,Jumeirah Village Triangle
+685,ME'AISEM FIRST,معيصم الأولى,485,me-aisem-first,Me'Aisem First,معيصم الأول,International Media Production Zone
+686,ME'AISEM SECOND,معيصم الثانية,486,me-aisem-second,Me'Aisem Second,معيصم الثانية,
+711,AL AWIR FIRST,العوير الأولى,398,al-aweer-first,Al Aweer First,العوير الأولى,
+721,AL AWIR SECOND,العوير الثانية,399,al-aweer-second,Al Aweer Second,العوير الثانية,
+724,ENKHALI,نخلي,487,anakhali,Anakhali,نخلي,
+727,AL WOHOOSH,الوحوش,488,al-wohoosh,Al Wohoosh,الوحوش,
+731,LEHBAB FIRST,لهباب الأولى,489,lehbab-first,Lehbab First,لهباب الاولى,
+735,AL MERYAL,المريال,490,al-meryal,Al Meryal,المريال,
+736,NAZWAH,نزوه,392,nazwah,Nazwah,نزوه,
+811,WARSAN THIRD,ورسان الثالثة,345,al-warsan-third,Al Warsan Third,ورسان الثالثه,
+812,AL ROWAIYAH FIRST,الرويه الأولى,492,al-rowaiyah-first,Al Rowaiyah First,الروية الأولى,
+813,AL ROWAIYAH SECOND,الرويه الثانية,493,al-rowaiyah-second,Al Rowaiyah Second,الروية الثانية,
+814,AL ROWAIYAH THIRD,الرويه الثالثة,471,al-rowaiyah-third,Al Rowaiyah Third,الرويه الثالثه,
+821,MEREIYEEL,مرييل,495,mereiyeel,Mereiyeel,مرييل,
+824,UMM AL DAMAN,أم الدمن,494,umm-addamin,Umm Addamin,أم الدمن,
+826,LE HEMAIRA,الحميرا,496,le-hemaira,Le Hemaira,الحميرا,
+831,LEHBAB SECOND,لهباب الثانية,497,lehbab-second,Lehbab Second,لهباب الثانية,
+835,UMM AL MO'MENEEN,أم المؤمنين,498,um-almoameneen,Um Almoameneen,ام المؤمنين,
+841,MARGHAM,مرغم,295,margham,Margham,مرغم,
+845,AL MAHA,المها,499,al-maha,Al Maha,المها,
+847,UMM ESELAY,أم السلي,500,um-esalay,Um Esalay,ام السلي,
+851,REMAH,رماح,501,remah,Remah,رماح,
+857,MARGAB,مرقب,524,muragab,Muragab,مرقب,
+861,YARAAH,يراح,468,yaraah,Yaraah,يراح,
+888,,,439,universe-islands,Universe Islands,جزر الكون,
+891,HATTA,حتا,525,hatta,Hatta,حتا,
+900,,,296,al-ruwayyah,Al Ruwayyah,الرويه,
+911,MADINAT HIND 1,مدينة هند 1,502,madinat-hind-1,Madinat Hind 1,مدينة هند 1,
+912,MADINAT HIND 2,مدينة هند 2,503,madinat-hind-2,Madinat Hind 2,مدينة هند 2,
+913,MADINAT HIND 3,مدينة هند 3,504,madinat-hind-3,Madinat Hind 3,مدينة هند 3,Tijara Town
+914,MADINAT HIND 4,مدينة هند 4,505,madinat-hind-4,Madinat Hind 4,مدينة هند 4,DAMAC HILLS 2
+915,AL YUFRAH 1,اليفره 1,469,al-yufrah-1,Al Yufrah 1,اليفره 1,The Valley
+916,AL YUFRAH 2,اليفره 2,449,al-yufrah-2,Al Yufrah 2,اليفره 2,
+917,AL MARMOOM,المرموم,288,al-marmoom,Al Marmoom,المرموم,
+918,AL YUFRAH 3,اليفره 3,528,al-yufrah-3,Al Yufrah 3,اليفره 3,
+919,AL YUFRAH 2,اليفره 2,529,al-yufrah-4,Al Yufrah 4,اليفره 4,
+921,AL YALAYIS 1,اليلايس 1,506,al-yelayiss-1,Al Yelayiss 1,اليلايس 1,
+922,AL YALAYIS 2,اليلايس 2,507,al-yelayiss-2,Al Yelayiss 2,اليلايس 2,TOWN SQUARE
+923,AL YALAYIS 3,اليلايس 3,508,al-yelayiss-3,Al Yelayiss 3,اليلايس 3,
+924,AL YALAYIS 4,اليلايس 4,509,al-yelayiss-4,Al Yelayiss 4,اليلايس 4,
+925,AL YALAYIS 5,اليلايس 5,510,al-yelayiss-5,Al Yelayiss 5,اليلايس 5,
+931,AL LESAILY,الليسيلي,391,al-lusaily,Al Lusaily,اللسيلى,
+941,GRAYTEESAH,قريطيسه,349,grayteesah,Grayteesah,قريطيسه,
+945,AL FAGAA,الفقع,470,al-faga-a,Al Faga'A,الفقع,
+951,SAIH AL SALAM,سيح السلم,511,saih-alsalam,Saih Alsalam,سيح السلم,
+956,AL HATHMAH,الحثمة,512,al-hathmah,Al Hathmah,الحثمة,
+961,MADINAT LATIFA,مدينة لطيفة,513,madinat-latifa,Madinat Latifa,مدينة لطيفة,
+967,GHADEER BARASHY,غدير براشي,514,ghadeer-barashy,Ghadeer Barashy,غدير براشي,
+971,SAIH AL DAHAL,سيح الدحل,515,saih-aldahal,Saih Aldahal,سيح الدحل,
+975,AL O'SHOOSH,العشوش,516,al-oshoosh,Al Oshoosh,العشوش,
+978,SAIH SHUA'ALAH,سيح شعيله,517,saih-shuaelah,Saih Shuaelah,سيح شعيله,
+981,MUGATRAH,مقطره,518,mugatrah,Mugatrah,مقطرة,
+987,AL LAYAN 1,الليان 1,519,al-layan1,Al Layan1,الليان1,
+988,AL LAYAN 2,الليان 2,520,al-layan-2,Al Layan 2,الليان 2,
+991,HEFAIR,حفير,521,hafair,Hafair,حفير,
