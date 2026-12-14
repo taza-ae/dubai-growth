@@ -1,0 +1,34 @@
+{
+  "name": "dubai-growth",
+  "github": "taza-ae/dubai-growth",
+  "doi": "",
+  "title": "Dubai Population and Building Permits by Community",
+  "subtitle": "Residents and building permits for every Dubai community, in English and Arabic",
+  "pretty_name": "Dubai population and building permits by community",
+  "licence": {
+    "hf": {
+      "license": "other",
+      "license_name": "dubai-open-data-licence-and-cc-by-4.0",
+      "license_link": "LICENSE.md"
+    },
+    "kaggle": "other",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/*.csv", "LICENSE.md", "METHOD.md", "DATA-DICTIONARY.md", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "hf_images": ["img/slope.webp", "img/permits.webp", "img/growth.webp"],
+  "cover": [".github/social-preview.png", "img/cover.webp"],
+  "kaggle_exclude": [],
+  "hf_tags": ["dubai", "uae", "population", "demographics", "building-permits", "urban-growth", "real-estate", "arabic", "open-data", "tabular", "dubai-municipality", "dubai-statistics-center"],
+  "hf_size": "1K<n<10K",
+  "hf_configs": [
+    {"config_name": "population_by_community", "data_files": "data/population_by_community.csv", "default": true},
+    {"config_name": "population_totals", "data_files": "data/population_totals.csv"},
+    {"config_name": "permits_by_community_year", "data_files": "data/permits_by_community_year.csv"},
+    {"config_name": "permits_by_year", "data_files": "data/permits_by_year.csv"},
+    {"config_name": "communities", "data_files": "data/communities.csv"},
+    {"config_name": "crosswalk_community_area", "data_files": "data/crosswalk_community_area.csv"}
+  ],
+  "kaggle_keywords": ["cities and urban areas", "demographics", "real estate", "geography", "tabular", "arabic"],
+  "notebook_title": "Dubai growth: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-growth"
+}
