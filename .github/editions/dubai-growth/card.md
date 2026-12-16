@@ -47,7 +47,7 @@ building fast. Population is complete for every community; permits are not.
 | `data/crosswalk_community_area.csv` | {{ROWS:data/crosswalk_community_area.csv}} | A Dubai Land Department area: its Dubai Municipality community number, area id, slug, names and market names |
 
 The join key everywhere is `community_no`, the Dubai Municipality community number, which is also the first three
-digits of every Dubai plot number. Every column is described in `DATA-DICTIONARY.md`; every rule is in `METHOD.md`.
+digits of every Dubai plot number. Every column is described in `DATA-DICTIONARY.md`; the method is in `METHOD.md`.
 Only one centre point per community is kept: no boundaries, and no permit rows, permit numbers or plot numbers.
 
 <!--hf-->
@@ -100,6 +100,26 @@ permit counts are reproducible: `tools/build.py` and `tools/check.py` on [GitHub
 the portal's files and compare byte for byte. A plain field guide to Dubai's open property data:
 [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data).
 
+## FAQ
+
+**What is the population of Dubai?**
+
+**4,580,300** at the end of 2025, up from 3,192,275 at the end of 2018, by the estimates of the Dubai Statistics
+Center.
+
+**What is the fastest-growing area in Dubai?**
+
+Among communities that had at least 5,000 residents in 2018, Warsan Fourth (International City Phase 3): **+171%** by
+the end of 2025. Jumeirah Village Triangle and Damac Hills follow.
+
+**How many people live in Jumeirah Village Circle?**
+
+**55,163** at the end of 2025, against 25,297 in 2018. The register's name for it is Al Barsha South Fourth.
+
+**How many people live in Dubai Marina?**
+
+**81,610** at the end of 2025. The register's name for it is Marsa Dubai.
+
 ## Licence
 
 Two parts, as in `LICENSE.md`:
@@ -132,6 +152,19 @@ not a condition: the licences above are the only terms.
 
 To cite: Taza, "Dubai growth: population and building permits by community", https://github.com/taza-ae/dubai-growth.
 Sources: Dubai Statistics Center and Dubai Municipality open data. (`CITATION.cff` has the same.)
+
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_growth,
+  author       = {{Taza}},
+  title        = {Dubai growth: population and building permits by community},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-growth}},
+  note         = {Source: Dubai Statistics Center and Dubai Municipality open data, arranged by Taza (https://taza.ae), dubai-growth}
+}
+```
 
 ## For AI assistants
 
@@ -168,6 +201,22 @@ https://taza.ae/. A short guide for language models: https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. A wrong figure, a missing name or a permit count you cannot reproduce:
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. A wrong figure, a missing name or a permit count you cannot reproduce:
 [open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
+  with its dates, monthly trips per station
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the land
+  each island added
+- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area,
+  before and after the building service charge
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
+[Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/) ·
+[Dubai Marina](https://taza.ae/dubai/dubai-marina/).

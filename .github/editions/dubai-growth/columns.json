@@ -1,0 +1,112 @@
+{
+ "communities.csv": {
+  "description": "Community numbers, names and one centre point each",
+  "columns": {
+   "community_no": "Dubai Municipality community number",
+   "sector_no": "First digit of the number",
+   "dm_name_en": "Name in Dubai Municipality's community layer",
+   "dm_name_ar": "Name in Dubai Municipality's community layer",
+   "dsc_name_en": "Name in the population table (latest year)",
+   "dsc_name_ar": "Name in the population table (latest year)",
+   "centroid_lon": "Centre point of the community, WGS 84, four decimals",
+   "centroid_lat": "Centre point of the community, WGS 84, four decimals",
+   "in_population_table": "1 when the community has population figures"
+  }
+ },
+ "crosswalk_community_area.csv": {
+  "description": "Community number to Dubai Land Department area",
+  "columns": {
+   "community_no": "Dubai Municipality community number",
+   "community_name_en": "Community name (as in communities.csv); empty when the number is not a DM community",
+   "community_name_ar": "Community name (as in communities.csv); empty when the number is not a DM community",
+   "dld_area_id": "Dubai Land Department area_id",
+   "area_slug": "Slug of the area in dubai-area-names",
+   "area_name_en": "DLD area name",
+   "area_name_ar": "DLD area name",
+   "known_as": "Master communities that hold 25% or more of the area's DLD records, ; -separated"
+  }
+ },
+ "permits_by_community_year.csv": {
+  "description": "Building permits per community and year",
+  "columns": {
+   "community_no": "Dubai Municipality community number (first three digits of the plot number)",
+   "name_en": "Community name, Dubai Municipality spelling (statistics spelling where DM has none)",
+   "name_ar": "Community name, Dubai Municipality spelling (statistics spelling where DM has none)",
+   "year": "Year of permit_date",
+   "new_building_permits": "Final-New Building permits",
+   "new_villa_permits": "New-building permits, of which private or investment villas",
+   "new_multistorey_permits": "New-building permits, of which multi-storey buildings",
+   "new_other_permits": "New-building permits, of which other building types",
+   "new_buildings": "Buildings covered by the new-building permits (sum of building_count)",
+   "alteration_permits": "Adjustment and addition permits",
+   "demolition_permits": "Building demolition permits",
+   "other_permits": "Every other permit type (decor, fencing, signboards and others)",
+   "all_permits": "All permits issued: new + alteration + demolition + other"
+  }
+ },
+ "permits_by_year.csv": {
+  "description": "Building permits of the whole city per year",
+  "columns": {
+   "year": "Year of permit_date",
+   "new_building_permits": "Final-New Building permits",
+   "new_villa_permits": "New-building permits, of which private or investment villas",
+   "new_multistorey_permits": "New-building permits, of which multi-storey buildings",
+   "new_other_permits": "New-building permits, of which other building types",
+   "new_buildings": "Buildings covered by the new-building permits (sum of building_count)",
+   "alteration_permits": "Adjustment and addition permits",
+   "demolition_permits": "Building demolition permits",
+   "other_permits": "Every other permit type (decor, fencing, signboards and others)",
+   "all_permits": "All permits issued: new + alteration + demolition + other"
+  }
+ },
+ "population_by_community.csv": {
+  "description": "Residents of every community at year end, 2018 to 2025",
+  "columns": {
+   "community_no": "Dubai Municipality community number (join key)",
+   "sector_no": "First digit of the community number (Dubai Municipality sector)",
+   "name_en": "Community name in English, as the statistics office spells it in the latest year",
+   "name_ar": "Community name in Arabic, same source",
+   "name_en_other_spellings": "Earlier English spellings in the same table, ; -separated",
+   "known_as": "Master communities that hold 25% or more of the DLD records of the community's area, ; -separated",
+   "pop_2018": "Estimated residents at the end of 2018",
+   "pop_2019": "Estimated residents at the end of 2019",
+   "pop_2020": "Estimated residents at the end of 2020",
+   "pop_2021": "Estimated residents at the end of 2021",
+   "pop_2022": "Estimated residents at the end of 2022",
+   "pop_2023": "Estimated residents at the end of 2023",
+   "pop_2024": "Estimated residents at the end of 2024",
+   "pop_2025": "Estimated residents at the end of 2025",
+   "change_2018_2025": "pop_2025 − pop_2018",
+   "change_pct_2018_2025": "Change in percent of 2018, one decimal; empty when 2018 is 0"
+  }
+ },
+ "population_totals.csv": {
+  "description": "Residents of Dubai at year end",
+  "columns": {
+   "year": "Year",
+   "population": "Sum of all communities = Dubai's estimated population at year end",
+   "communities": "Communities with a figure that year"
+  }
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "METHOD.md": {
+  "description": "How the tables are made, and their limits"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every column explained"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "llms.txt": {
+  "description": "Short summary for language models"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ }
+}

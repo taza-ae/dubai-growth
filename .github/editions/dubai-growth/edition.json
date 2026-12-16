@@ -30,5 +30,8 @@
   ],
   "kaggle_keywords": ["cities and urban areas", "demographics", "real estate", "geography", "tabular", "arabic"],
   "notebook_title": "Dubai growth: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-growth"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-growth",
+  "update_frequency": "annually",
+  "sources": "[Dubai Data portal](https://data.dubai/): estimated population by community (Dubai Statistics Center), building permits and the community layer (Dubai Municipality), area list (Dubai Land Department).",
+  "notebook_tags": ["demographics", "geography", "data visualization", "pandas"]
 }

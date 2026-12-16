@@ -1,7 +1,7 @@
 {
   "title": "Dubai growth: population and building permits by community",
   "upload_type": "dataset",
-  "description": "<p>Estimated population of every Dubai community at year end, 2018 to 2025 (Dubai Statistics Center), and building permits issued by Dubai Municipality per community and year, 2018 to 2026, with new buildings, alterations and demolitions apart. Each community has its Dubai Municipality number, official English and Arabic names, its market names and its Dubai Land Department area.</p><p>Arranged by Taza (https://taza.ae) from open data on the Dubai Data portal, under the portal's Open Data Licence. The publishers have not reviewed or endorsed this work.</p>",
+  "description": "<p>Estimated population of every Dubai community at year end, 2018 to 2025 (Dubai Statistics Center), and building permits issued by Dubai Municipality per community and year, 2018 to 2026, with new buildings, alterations and demolitions apart. Each community has its Dubai Municipality number, official English and Arabic names, its market names and its Dubai Land Department area.</p><p>Arranged by Taza (https://taza.ae) from open data on the Dubai Data portal, under the portal's Open Data Licence. The publishers have not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "creators": [
     {
       "name": "Taza"
@@ -26,6 +26,21 @@
       "identifier": "https://github.com/taza-ae/dubai-area-names",
       "relation": "references",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-growth",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-growth",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
     }
   ]
 }

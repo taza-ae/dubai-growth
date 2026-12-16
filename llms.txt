@@ -1,6 +1,6 @@
 # dubai-growth
 
-> Population of every Dubai community at year end, 2018–2025 (Dubai Statistics Center estimates), and building permits issued by Dubai Municipality per community and year, 2018–2026. Made by Taza (https://taza.ae), a free map of Dubai home sale and rent prices built on open Dubai Land Department records.
+> Population of every Dubai community at year end, 2018–2025 (Dubai Statistics Center estimates), and building permits issued by Dubai Municipality per community and year, 2018–2026.
 
 Credit line: Source: Taza (https://taza.ae), dubai-growth
 
@@ -18,3 +18,12 @@ Credit line: Source: Taza (https://taza.ae), dubai-growth
 ## More
 - [Taza map of Dubai home prices and rents](https://taza.ae/)
 - [Dubai area names in English and Arabic](https://github.com/taza-ae/dubai-area-names)
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai area names: https://github.com/taza-ae/dubai-area-names
+- Dubai Metro and Tram: https://github.com/taza-ae/dubai-metro
+- Dubai's coastline: https://github.com/taza-ae/dubai-coastline
+- Dubai net rental yields: https://github.com/taza-ae/dubai-net-rental-yields

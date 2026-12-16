@@ -5,6 +5,8 @@
 # Municipality issued in each of them, joined to the names people use on the market. Arranged by
 # [Taza](https://taza.ae/) from open data on the Dubai Data portal.
 #
+# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+#
 # GitHub: [taza-ae/dubai-growth](https://github.com/taza-ae/dubai-growth) ·
 # Area names in English and Arabic: [taza-ae/dubai-area-names](https://github.com/taza-ae/dubai-area-names) ·
 # Home prices and rents in these communities: [taza.ae](https://taza.ae/)
