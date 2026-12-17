@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-growth"><img src="img/cover.png" alt="Dubai growth: residents and building permits for every community of Dubai, with names in English and Arabic. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai growth: population and building permits by community
@@ -11,6 +13,7 @@ market (Jumeirah Village Circle, Arjan, Motor City...) and the Dubai Land Depart
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (method, checks, build scripts) ·
 [Area names in English and Arabic](https://github.com/taza-ae/dubai-area-names) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-growth)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-growth)<!--/kaggle-->
 
 Dubai's population is usually quoted as one city figure. The community figures exist on the Dubai Data portal as a
@@ -150,7 +153,8 @@ For the text and the charts: `{{CREDIT}}, CC BY 4.0`.
 Apps, websites, journalists and AI products that use these figures: please link to https://taza.ae. It is a request,
 not a condition: the licences above are the only terms.
 
-To cite: Taza, "Dubai growth: population and building permits by community", https://github.com/taza-ae/dubai-growth.
+To cite: Taza, "Dubai growth: population and building permits by community", https://github.com/taza-ae/dubai-growth,
+doi:{{DOI}}.
 Sources: Dubai Statistics Center and Dubai Municipality open data. (`CITATION.cff` has the same.)
 
 As BibTeX:
@@ -162,6 +166,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-growth}},
+  doi          = {{{DOI}}},
   note         = {Source: Dubai Statistics Center and Dubai Municipality open data, arranged by Taza (https://taza.ae), dubai-growth}
 }
 ```
