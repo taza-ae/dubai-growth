@@ -4,6 +4,8 @@
 
 # Dubai growth: population and building permits by community
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319258.svg)](https://doi.org/10.5281/zenodo.25319258)
+
 How many people live in each of Dubai's 226 communities, every year from 2018 to 2025, and how many building permits
 Dubai Municipality issued in each community from 2018 to 2026, with new buildings, alterations and demolitions apart.
 Every community has its Dubai Municipality number, its official name in English and Arabic, the name it goes by on the
@@ -11,7 +13,7 @@ market (Jumeirah Village Circle, Arjan, Motor City...) and the Dubai Land Depart
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [Tables](data/) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-growth) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-growth) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-growth-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319258) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-growth) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-growth) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-growth-starter-notebook)
 
 Dubai's population is published as one city figure, and the press quotes totals. The community figures exist on the
 Dubai Data portal, but only as a statistics table without the names people use. Here they are as plain CSV, joined to
@@ -204,6 +206,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-growth}},
+  doi          = {10.5281/zenodo.25319258},
   note         = {Source: Dubai Statistics Center and Dubai Municipality open data, arranged by Taza (https://taza.ae), dubai-growth}
 }
 ```
