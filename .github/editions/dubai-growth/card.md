@@ -26,7 +26,7 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}); what changed in each rele
 
 Residents of every community at the end of each year from {{FIRST:data/population_totals.csv:year}}, with Dubai's
 total in `population_totals.csv` (the communities add up to the published figure). Permits from
-{{FIRST:data/permits_by_year.csv:year}}, by community and year; the latest year runs to the release date, see
+{{FIRST:data/permits_by_year.csv:year}}, by community and year; the latest year is a part year, and its last day is in
 `CHANGELOG.md`.
 
 <!--hf-->
