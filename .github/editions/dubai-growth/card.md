@@ -125,7 +125,7 @@ the end of 2025. Jumeirah Village Triangle and Damac Hills follow.
 
 ## Licence
 
-Two parts, as in `LICENSE.md`:
+Three parts, as in `LICENSE.md`:
 
 - **The tables** are adapted from open data of the Dubai Statistics Center, Dubai Municipality and the Dubai Land
   Department, published on the [Dubai Data portal](https://data.dubai/), and are made available under the portal's
@@ -140,7 +140,7 @@ Two parts, as in `LICENSE.md`:
 - The Dubai Statistics Center, Dubai Municipality, the Dubai Land Department and Digital Dubai have not reviewed or
   endorsed this dataset. Their names are used only to state the source.
 
-Why two parts, and a template for your own data: [How to licence DLD-derived data](https://github.com/taza-ae/dubai-open-property-data/blob/main/LICENSING-DLD-DATA.md).
+Why the tables and the text carry different licences, and a template for your own data: [How to licence DLD-derived data](https://github.com/taza-ae/dubai-open-property-data/blob/main/LICENSING-DLD-DATA.md).
 
 ## How to credit
 
