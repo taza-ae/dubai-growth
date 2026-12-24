@@ -214,12 +214,12 @@ about the city. A wrong figure, a missing name or a permit count you cannot repr
 
 - [Dubai homes pipeline](https://github.com/taza-ae/dubai-homes-pipeline): homes due and homes finished by year,
   city totals from the projects register
-- [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
-  from satellite data
+- [Dubai night lights](https://github.com/taza-ae/dubai-night-lights): how bright the city is at night, year by
+  year since 1992, from two satellite records
 - [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
   with its dates, monthly trips per station
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
-  and Arabic, sent to one id
+- [Dubai school fees](https://github.com/taza-ae/dubai-school-fees): what a year of private school costs by
+  curriculum, inspection rating and grade, from the regulator's open data
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
