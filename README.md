@@ -19,8 +19,7 @@ Dubai's population is published as one city figure, and the press quotes totals.
 Dubai Data portal, but only as a statistics table without the names people use. Here they are as plain CSV, joined to
 the market names, with the permit counts beside them.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 ## Fastest-growing communities in Dubai, 2018 to 2025
 
@@ -236,6 +235,12 @@ only to state the source. This is information about public statistics, not legal
 A wrong figure, a missing name or a permit count you cannot reproduce:
 [open an issue](https://github.com/taza-ae/dubai-growth/issues/new) or write to info@taza.ae.
 Releases and what changed in each are in [`CHANGELOG.md`](CHANGELOG.md).
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth&utm_content=about)**
 
 ## More open data from Taza
 
