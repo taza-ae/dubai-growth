@@ -11,7 +11,7 @@ Dubai Municipality issued in each community from 2018 to 2026, with new building
 Every community has its Dubai Municipality number, its official name in English and Arabic, the name it goes by on the
 market (Jumeirah Village Circle, Arjan, Motor City...) and the Dubai Land Department area it belongs to.
 
-**[Open the map of Dubai homes](https://taza.ae/)** · [Tables](data/) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
+**[Explore Dubai homes on the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-growth&utm_content=readme-map)** · [Tables](data/) · [Method](METHOD.md) · [Data dictionary](DATA-DICTIONARY.md) · [Area names](https://github.com/taza-ae/dubai-area-names) · [How to credit](#how-to-credit)
 
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319258) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-growth) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-growth) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-growth-starter-notebook)
 
